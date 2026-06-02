@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>qrc;rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="Header Files\ModelInfer">
+      <UniqueIdentifier>{28d9bd00-882b-4bd6-b81c-8857b0c0b42c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="DeformationDetect.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtMoc Include="DeformationDetect.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <ClCompile Include="DeformationDetect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DaHengCamera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LensControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CalibrationIn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageThread.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LensUI.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CalibrationUI.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeDisplayThread.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyLabel.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LoopDetectConfig.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WarnningConfig.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayImage.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Global.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveImageThread.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AddRegion.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AddPrePoint.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AddDefPrePoint.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GraphWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TcpClientThread.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PointLists.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelInfer\light_glue.cpp">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelInfer\logger.cpp">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelInfer\super_glue.cpp">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelInfer\super_point.cpp">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelInfer\xfeat.cpp">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClCompile>
+    <ClCompile Include="YTControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="YunTaiControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PyModel.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ShowLabel.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CameraUI.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DaHengCamera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="head.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CalibrationIn.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Global.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\common.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\dirent.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\light_glue.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\read_config.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\super_glue.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\super_point.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\utils.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelInfer\xfeat.h">
+      <Filter>Header Files\ModelInfer</Filter>
+    </ClInclude>
+    <ClInclude Include="YTControl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="LensControl.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="ImageThread.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="LensUI.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CalibrationUI.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="TimeDisplayThread.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="MyLabel.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="GraphWidget.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="LoopDetectConfig.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="WarnningConfig.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="PlayImage.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="SaveImageThread.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AddRegion.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AddPrePoint.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AddDefPrePoint.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="TcpClientThread.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="PointLists.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="YunTaiControl.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="PyModel.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="ShowLabel.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CameraUI.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DeformationDetect.pro">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DeformationDetect.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="LensUI.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CalibrationUI.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="LoopDetectConfig.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="WarnningConfig.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="AddRegion.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="DeformationDetect.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="PointLists.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="AddDefPrePoint.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="AddPrePoint.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CameraUI.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+  </ItemGroup>
+</Project>

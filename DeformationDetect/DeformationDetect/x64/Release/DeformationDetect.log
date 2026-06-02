@@ -1,0 +1,16 @@
+﻿  DeformationDetect.cpp
+  main.cpp
+d:\qt\qt5.9.8\5.9.8\msvc2017_64\include\qtcharts\qchartglobal.h(62): warning C4005: “QT_CHARTS_USE_NAMESPACE”: 宏重定义 (编译源文件 main.cpp)
+  d:\wzygq(20221208)\c++project\deformationdetect\deformationdetect\deformationdetect.h(6): note: 参见“QT_CHARTS_USE_NAMESPACE”的前一个定义 (编译源文件 main.cpp)
+d:\qt\qt5.9.8\5.9.8\msvc2017_64\include\qtcharts\qchartglobal.h(62): warning C4005: “QT_CHARTS_USE_NAMESPACE”: 宏重定义 (编译源文件 DeformationDetect.cpp)
+  d:\wzygq(20221208)\c++project\deformationdetect\deformationdetect\deformationdetect.h(6): note: 参见“QT_CHARTS_USE_NAMESPACE”的前一个定义 (编译源文件 DeformationDetect.cpp)
+d:\tensorrt-8.6.0.12\include\nvinfer.h(6124): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 DeformationDetect.cpp)
+d:\tensorrt-8.6.0.12\include\nvinfer.h(6124): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 main.cpp)
+d:\wzygq(20221208)\c++project\deformationdetect\deformationdetect\modelinfer\super_point.h(13): warning C4067: 预处理器指令后有意外标记 - 应输入换行符 (编译源文件 DeformationDetect.cpp)
+d:\wzygq(20221208)\c++project\deformationdetect\deformationdetect\modelinfer\super_point.h(13): warning C4067: 预处理器指令后有意外标记 - 应输入换行符 (编译源文件 main.cpp)
+  Defining YAML_CPP_API for DLL import
+  Defining YAML_CPP_API for DLL import
+c:\users\admin\appdata\local\programs\python\python38\lib\site-packages\numpy\core\include\numpy\npy_1_7_deprecated_api.h(14): warning Msg: Using deprecated NumPy API, disable it with #define NPY_NO_DEPRECATED_API NPY_1_7_API_VERSION
+c:\users\admin\appdata\local\programs\python\python38\lib\site-packages\numpy\core\include\numpy\npy_1_7_deprecated_api.h(14): warning Msg: Using deprecated NumPy API, disable it with #define NPY_NO_DEPRECATED_API NPY_1_7_API_VERSION
+qtmain.lib(qtmain_win.obj) : warning LNK4099: 未找到 PDB“qtmain.pdb”(使用“qtmain.lib(qtmain_win.obj)”或在“D:\wzygq(20221208)\c++project\DeformationDetect\x64\Release\qtmain.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+  DeformationDetect.vcxproj -> D:\wzygq(20221208)\c++project\DeformationDetect\x64\Release\DeformationDetect.exe

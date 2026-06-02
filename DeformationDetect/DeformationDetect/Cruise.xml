@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<root>
+    <cruise name="巡航点位2">
+        <param name="云台预置位">1</param>
+        <param name="镜头预置位">1</param>
+    </cruise>
+    <cruise name="巡航点位1">
+        <param name="云台预置位">2</param>
+        <param name="镜头预置位">2</param>
+    </cruise>
+    <cruise name="巡航点位3">
+        <param name="云台预置位">3</param>
+        <param name="镜头预置位">3</param>
+    </cruise>
+    <cruise name="巡航点位4">
+        <param name="云台预置位">4</param>
+        <param name="镜头预置位">4</param>
+    </cruise>
+    <cruise name="巡航点位5">
+        <param name="云台预置位">5</param>
+        <param name="镜头预置位">5</param>
+    </cruise>
+    <cruise name="巡航点位6">
+        <param name="云台预置位">6</param>
+        <param name="镜头预置位">6</param>
+    </cruise>
+</root>

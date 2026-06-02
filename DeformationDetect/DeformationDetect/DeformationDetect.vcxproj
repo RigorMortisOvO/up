@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{231347A2-8296-41F1-A01A-9A4842115CA9}</ProjectGuid>
+    <Keyword>QtVS_v304</Keyword>
+    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt_defaults.props')">
+    <Import Project="$(QtMsBuild)\qt_defaults.props" />
+  </ImportGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="QtSettings">
+    <QtInstall>msvc_2017X64</QtInstall>
+    <QtModules>core;xml;opengl;network;gui;xmlpatterns;widgets;serialport;quick;concurrent;serialbus;charts</QtModules>
+    <QtBuildConfig>release</QtBuildConfig>
+    <QtQMakeTemplate>app</QtQMakeTemplate>
+  </PropertyGroup>
+  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') or !Exists('$(QtMsBuild)\qt.props')">
+    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />
+  </Target>
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Link>
+      <AdditionalDependencies>Qt5Core.lib;Qt5Charts.lib;python38.lib;python3.lib;npymath.lib	;opencv_world412.lib;GxIAPICPPEx.lib;log4cpp.lib;onnxruntime.lib;dl.lib;yaml-cpp.lib;nvinfer.lib;nvinfer_plugin.lib;nvonnxparser.lib;nvparsers.lib;cublas.lib;cuda.lib;cudadevrt.lib;cudart.lib;cudart_static.lib;cudnn.lib;cufft.lib;cufftw.lib;curand.lib;cusolver.lib;cusparse.lib;nppc.lib;nppial.lib;nppicc.lib;nppidei.lib;nppif.lib;nppig.lib;nppim.lib;nppist.lib;nppisu.lib;nppitc.lib;npps.lib;nvblas.lib;nvml.lib;nvrtc.lib;OpenCL.lib;onnxruntime_providers_cuda.lib;onnxruntime_providers_shared.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:\Qt\Qt5.9.8\5.9.8\msvc2017_64\lib;C:\Users\Admin\AppData\Local\Programs\Python\Python38\Lib\site-packages\numpy\core\lib;C:\Users\Admin\AppData\Local\Programs\Python\Python38\libs;C:\Users\Admin\AppData\Local\Programs\Python\Python38\Lib;..\ThirdPartLibrary\onnxruntime-win-x64\onnxruntime-win-x64-gpu-1.15.0\lib;..\ThirdPartLibrary\onnxruntime-win-x64\onnxruntime-win-x64-1.14.1\lib;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\lib\x64;..\ThirdPartLibrary\yaml-cpp-0.8.0\lib;..\ThirdPartLibrary\dlfcn-win32\lib;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\lib;D:\TensorRT-8.6.0.12\lib;..\..\ThirdPartLibrary\DaHengCamera\lib\x64;..\..\ThirdPartLibrary\Log4cpp_VS2015_X64\lib;..\..\ThirdPartLibrary\OpenCV4.1.2_VS2015_X64\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Qt\Qt5.9.8\5.9.8\msvc2017_64\include\QtCharts;C:\Users\Admin\AppData\Local\Programs\Python\Python38\Lib\site-packages\numpy\core\include;C:\Users\Admin\AppData\Local\Programs\Python\Python38\include;..\ThirdPartLibrary\Eigen\eigen3;..\ThirdPartLibrary\onnxruntime-win-x64\onnxruntime-win-x64-1.14.1\include;..\ThirdPartLibrary\yaml-cpp-0.8.0\include;..\ThirdPartLibrary\dlfcn-win32\include;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\include;D:\TensorRT-8.6.0.12\include;..\..\ThirdPartLibrary\Eigen\eigen3\Eigen;..\ThirdPartLibrary\lightglue_tensorrt\include\tensorrtbuffer\include;D:\wzygq(20221208)\c++project\DeformationDetect\DeformationDetect;..\..\ThirdPartLibrary\Log4cpp_VS2015_X64\Include;..\..\ThirdPartLibrary\DaHengCamera\inc;..\..\ThirdPartLibrary\OpenCV4.1.2_VS2015_X64\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>false</SDLCheck>
+      <ExceptionHandling>Async</ExceptionHandling>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ClCompile>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AddDefPrePoint.cpp" />
+    <ClCompile Include="AddPrePoint.cpp" />
+    <ClCompile Include="AddRegion.cpp" />
+    <ClCompile Include="CameraUI.cpp" />
+    <ClCompile Include="Global.cpp" />
+    <ClCompile Include="GraphWidget.cpp">
+      <DynamicSource Condition="'$(Configuration)|$(Platform)'=='Release|x64'">input</DynamicSource>
+      <QtMocFileName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(Filename).moc</QtMocFileName>
+    </ClCompile>
+    <ClCompile Include="LoopDetectConfig.cpp" />
+    <ClCompile Include="ModelInfer\light_glue.cpp" />
+    <ClCompile Include="ModelInfer\logger.cpp" />
+    <ClCompile Include="ModelInfer\super_glue.cpp" />
+    <ClCompile Include="ModelInfer\super_point.cpp" />
+    <ClCompile Include="ModelInfer\xfeat.cpp" />
+    <ClCompile Include="MyLabel.cpp" />
+    <ClCompile Include="PlayImage.cpp" />
+    <ClCompile Include="PointLists.cpp" />
+    <ClCompile Include="PyModel.cpp" />
+    <ClCompile Include="SaveImageThread.cpp" />
+    <ClCompile Include="ShowLabel.cpp" />
+    <ClCompile Include="TcpClientThread.cpp" />
+    <ClCompile Include="TimeDisplayThread.cpp" />
+    <ClCompile Include="WarnningConfig.cpp" />
+    <ClCompile Include="YTControl.cpp" />
+    <ClCompile Include="YunTaiControl.cpp" />
+    <QtRcc Include="DeformationDetect.qrc" />
+    <QtUic Include="AddDefPrePoint.ui" />
+    <QtUic Include="AddPrePoint.ui" />
+    <QtUic Include="AddRegion.ui" />
+    <QtUic Include="CalibrationUI.ui" />
+    <QtMoc Include="DeformationDetect.h" />
+    <ClCompile Include="CalibrationIn.cpp" />
+    <ClCompile Include="CalibrationUI.cpp" />
+    <ClCompile Include="DaHengCamera.cpp" />
+    <ClCompile Include="DeformationDetect.cpp" />
+    <ClCompile Include="ImageThread.cpp" />
+    <ClCompile Include="LensControl.cpp" />
+    <ClCompile Include="LensUI.cpp" />
+    <ClCompile Include="main.cpp" />
+    <QtUic Include="CameraUI.ui" />
+    <QtUic Include="DeformationDetect.ui" />
+    <QtUic Include="LensUI.ui" />
+    <QtUic Include="LoopDetectConfig.ui" />
+    <QtUic Include="PointLists.ui" />
+    <QtUic Include="WarnningConfig.ui" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="PyModel.h" />
+    <QtMoc Include="ShowLabel.h" />
+    <QtMoc Include="CameraUI.h" />
+    <ClInclude Include="YTControl.h" />
+    <QtMoc Include="YunTaiControl.h" />
+    <QtMoc Include="TcpClientThread.h" />
+    <QtMoc Include="AddRegion.h" />
+    <QtMoc Include="AddPrePoint.h" />
+    <QtMoc Include="AddDefPrePoint.h" />
+    <ClInclude Include="CalibrationIn.h" />
+    <QtMoc Include="SaveImageThread.h" />
+    <QtMoc Include="WarnningConfig.h" />
+    <QtMoc Include="TimeDisplayThread.h" />
+    <QtMoc Include="CalibrationUI.h" />
+    <ClInclude Include="DaHengCamera.h" />
+    <QtMoc Include="GraphWidget.h" />
+    <ClInclude Include="Global.h" />
+    <ClInclude Include="head.h" />
+    <QtMoc Include="LensUI.h" />
+    <QtMoc Include="ImageThread.h" />
+    <QtMoc Include="MyLabel.h" />
+    <QtMoc Include="LoopDetectConfig.h" />
+    <QtMoc Include="PlayImage.h" />
+    <QtMoc Include="PointLists.h" />
+    <ClInclude Include="ModelInfer\common.h" />
+    <ClInclude Include="ModelInfer\dirent.h" />
+    <ClInclude Include="ModelInfer\light_glue.h" />
+    <ClInclude Include="ModelInfer\read_config.h" />
+    <ClInclude Include="ModelInfer\super_glue.h" />
+    <ClInclude Include="ModelInfer\super_point.h" />
+    <ClInclude Include="ModelInfer\utils.h" />
+    <ClInclude Include="ModelInfer\xfeat.h" />
+    <ClInclude Include="resource.h" />
+    <QtMoc Include="LensControl.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DeformationDetect.pro" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DeformationDetect.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">
+    <Import Project="$(QtMsBuild)\qt.targets" />
+  </ImportGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

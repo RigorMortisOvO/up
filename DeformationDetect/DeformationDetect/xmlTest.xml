@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <cruise name="巡航点位1">
+        <coord_point name="巡航点位坐标">
+            <P,T,Z>1,1,1</P,T,Z>
+        </coord_point>
+        <region name="基坑区域">
+            <X,Y,Z>2,2,2</X,Y,Z>
+        </region>
+        <region name="打桩区域">
+            <X,Y,Z>3,3,3</X,Y,Z>
+        </region>
+    </cruise>
+</root>

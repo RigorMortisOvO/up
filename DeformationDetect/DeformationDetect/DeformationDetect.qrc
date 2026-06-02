@@ -1,0 +1,34 @@
+<RCC>
+  <qresource prefix="DeformationDetect">
+    <file>Resources/green.png</file>
+    <file>Resources/red.png</file>
+    <file>Resources/start_detect.png</file>
+    <file>Resources/stop_detect.png</file>
+    <file>Resources/full.png</file>
+    <file>Resources/task_stop.png</file>
+    <file>Resources/delete_pre.png</file>
+    <file>Resources/ellipse_pre.png</file>
+    <file>Resources/line_pre.png</file>
+    <file>Resources/ploygon_pre.png</file>
+    <file>Resources/rect_pre.png</file>
+    <file>Resources/20240823150330.png</file>
+    <file>Resources/add_l.png</file>
+    <file>Resources/add_r.png</file>
+    <file>Resources/pre_l.png</file>
+    <file>Resources/pre_r.png</file>
+    <file>Resources/8e615e3835d342429bf296d88a9277f2.png</file>
+    <file>Resources/delete.png</file>
+    <file>Resources/ellipse.png</file>
+    <file>Resources/line.png</file>
+    <file>Resources/ploygon.png</file>
+    <file>Resources/rect.png</file>
+    <file>Resources/yuntai.png</file>
+    <file>Resources/yuntai.png</file>
+    <file>Resources/number1.png</file>
+    <file>Resources/number2.png</file>
+    <file>Resources/config.png</file>
+    <file>Resources/u32.png</file>
+    <file>Resources/task_start.png</file>
+    <file>DeformationDetect.qrc</file>
+  </qresource>
+</RCC>
